@@ -1234,6 +1234,7 @@
 <is_base_service>true</is_base_service>
 </doctor>
 </clinic>
+  </offer>
 <offer id="offer_37">
 <url>https://familydoctor.spb.ru/staff/tsentr-snizheniya-vesa/chernenko-elena-andreevna/?utm_source=yandexserp</url>
 <appointment>true</appointment>
