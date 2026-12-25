@@ -662,7 +662,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>3800</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_4"/>
@@ -679,7 +679,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>4000</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_6"/>
@@ -696,7 +696,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>2800</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_6"/>
@@ -713,7 +713,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_8"/>
@@ -764,7 +764,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
