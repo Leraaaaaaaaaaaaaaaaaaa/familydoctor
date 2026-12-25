@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+This XML file does not appear to have any style information associated with it. The document tree is shown below.
 <shop version="2.0" date="2025-10-10 08:06">
 <name>Центр лечения аритмий</name>
 <company>Северо-Западный центр диагностики и лечения аритмий</company>
@@ -413,7 +413,7 @@
 </doctor>
 <doctor id="doctor_36">
 <name>Михайловская Елена Николаевна</name>
-<url>https://stcardio.ru/doctors/mikhaylovskaya-elena-nikolayevna/?utm_source=yandexserp</url>
+<url>https://stcardio.ru/doctors/mikhaylovskaya-elena-nikolayevna</url>
 <description>Кардиолог-аритмолог</description>
 <picture>https://rawcdn.githack.com/fid-zum/main/refs/heads/main/foto/IMG_20260902_151815.jpg.webp</picture>
 <first_name>Елена</first_name>
