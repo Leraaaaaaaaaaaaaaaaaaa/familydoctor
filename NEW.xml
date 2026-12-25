@@ -1,4 +1,5 @@
-<shop version="2.0" date="2026-12-07 15:58">
+<?xml version='1.0' encoding='utf-8'?>
+<shop version="2.0" date="2026-12-25 15:58">
 <name>Семейный доктор</name>
 <company>ООО «АнтМед»</company>
 <url>https://familydoctor.spb.ru/</url>
@@ -360,7 +361,7 @@
 <first_name>Алёна</first_name>
 <surname>Дроженко</surname>
 <patronymic>Константиновна</patronymic>
-<description/>
+<description />
 <url>https://familydoctor.spb.ru/staff/akusherstvo-i-ginekologiya/drozhenko-alyona-konstantinovna/?utm_source=yandexserp</url>
 <picture>https://rawcdn.githack.com/Leraaaaaaaaaaaaaaaaaaa/familydoctor/2db9e0e0e0e706e6545bc7a716bf3a80c828a220/%D0%94%D1%80%D0%BE%D0%B6%D0%B5%D0%BD%D0%BA%D0%BE.webp</picture>
 <experience_years>10</experience_years>
@@ -374,7 +375,7 @@
 <first_name>Елена</first_name>
 <surname>Михайловская</surname>
 <patronymic>Николаевна</patronymic>
-<description/>
+<description />
 <url>https://familydoctor.spb.ru/staff/kardiologiya/mikhaylovskaya-elena-nikolayevna/?utm_source=yandexserp</url>
 <picture>https://rawcdn.githack.com/Leraaaaaaaaaaaaaaaaaaa/familydoctor/2e906039dd823600e0bc1a67343225daad535c05/%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F.jpg.webp</picture>
 <experience_years>36</experience_years>
@@ -514,7 +515,7 @@
 <first_name>Людмила</first_name>
 <surname>Гузь</surname>
 <patronymic>Федоровна</patronymic>
-<description/>
+<description />
 <url>https://familydoctor.spb.ru/staff/endokrinologi/guz-lyudmila-fedorovna/?utm_source=yandexserp</url>
 <picture>https://rawcdn.githack.com/Leraaaaaaaaaaaaaaaaaaa/familydoctor/b4e262983bdf64fc3777fa4124958a0fd9a4020e/%D0%93%D1%83%D0%B7%D1%8C.webp</picture>
 <experience_years>38</experience_years>
@@ -665,7 +666,7 @@
 <base_price>3800</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_4"/>
+<service id="service_4" />
 <clinic id="clinic_1">
 <doctor id="doctor_2">
 <speciality>Уролог</speciality>
@@ -682,7 +683,7 @@
 <base_price>4000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_6"/>
+<service id="service_6" />
 <clinic id="clinic_1">
 <doctor id="doctor_3">
 <speciality>Терапевт</speciality>
@@ -699,7 +700,7 @@
 <base_price>2800</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_6"/>
+<service id="service_6" />
 <clinic id="clinic_1">
 <doctor id="doctor_4">
 <speciality>Терапевт</speciality>
@@ -716,7 +717,7 @@
 <base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_8"/>
+<service id="service_8" />
 <clinic id="clinic_1">
 <doctor id="doctor_5">
 <speciality>Гастроэнтеролог</speciality>
@@ -733,7 +734,7 @@
 <base_price>2500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_8"/>
+<service id="service_8" />
 <clinic id="clinic_1">
 <doctor id="doctor_6">
 <speciality>Гастроэнтеролог</speciality>
@@ -750,7 +751,7 @@
 <base_price>3000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_7">
 <speciality>Кардиолог</speciality>
@@ -767,7 +768,7 @@
 <base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_1"/>
+<service id="service_1" />
 <clinic id="clinic_1">
 <doctor id="doctor_1">
 <speciality>Акушер-гинеколог</speciality>
@@ -781,10 +782,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>2300</base_price>
+<base_price>3800</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_9">
 <speciality>Кардиолог</speciality>
@@ -798,10 +799,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_10">
 <speciality>Кардиолог</speciality>
@@ -815,10 +816,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>4500</base_price>
+<base_price>5000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_11">
 <speciality>Кардиолог</speciality>
@@ -832,10 +833,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_12">
 <speciality>Кардиолог</speciality>
@@ -849,10 +850,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_13">
 <speciality>Кардиолог</speciality>
@@ -869,7 +870,7 @@
 <base_price>3000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_14">
 <speciality>Кардиолог</speciality>
@@ -883,10 +884,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_15">
 <speciality>Кардиолог</speciality>
@@ -900,10 +901,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_16">
 <speciality>Кардиолог</speciality>
@@ -917,10 +918,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_17">
 <speciality>Кардиолог</speciality>
@@ -934,10 +935,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>2500</base_price>
+<base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_12"/>
+<service id="service_12" />
 <clinic id="clinic_1">
 <doctor id="doctor_18">
 <speciality>Мануальный терапевт</speciality>
@@ -951,10 +952,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>2500</base_price>
+<base_price>4000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_13"/>
+<service id="service_13" />
 <clinic id="clinic_1">
 <doctor id="doctor_19">
 <speciality>Невролог</speciality>
@@ -968,10 +969,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>2500</base_price>
+<base_price>4000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_13"/>
+<service id="service_13" />
 <clinic id="clinic_1">
 <doctor id="doctor_20">
 <speciality>Невролог</speciality>
@@ -985,10 +986,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>2000</base_price>
+<base_price>2500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_14"/>
+<service id="service_14" />
 <clinic id="clinic_1">
 <doctor id="doctor_21">
 <speciality>Ортопед</speciality>
@@ -1005,7 +1006,7 @@
 <base_price>2000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_3"/>
+<service id="service_3" />
 <clinic id="clinic_1">
 <doctor id="doctor_22">
 <speciality>Врач УЗИ</speciality>
@@ -1022,7 +1023,7 @@
 <base_price>2000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_3"/>
+<service id="service_3" />
 <clinic id="clinic_1">
 <doctor id="doctor_23">
 <speciality>Врач УЗИ</speciality>
@@ -1039,7 +1040,7 @@
 <base_price>2000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_3"/>
+<service id="service_3" />
 <clinic id="clinic_1">
 <doctor id="doctor_24">
 <speciality>Врач УЗИ</speciality>
@@ -1056,7 +1057,7 @@
 <base_price>2000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_3"/>
+<service id="service_3" />
 <clinic id="clinic_1">
 <doctor id="doctor_25">
 <speciality>Врач УЗИ</speciality>
@@ -1070,10 +1071,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>2000</base_price>
+<base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_16"/>
+<service id="service_16" />
 <clinic id="clinic_1">
 <doctor id="doctor_26">
 <speciality>Отоларинголог</speciality>
@@ -1087,10 +1088,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_1"/>
+<service id="service_1" />
 <clinic id="clinic_1">
 <doctor id="doctor_27">
 <speciality>Акушер-гинеколог</speciality>
@@ -1107,7 +1108,7 @@
 <base_price>3800</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_7"/>
+<service id="service_7" />
 <clinic id="clinic_1">
 <doctor id="doctor_28">
 <speciality>Кардиолог</speciality>
@@ -1124,7 +1125,7 @@
 <base_price>1000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_3"/>
+<service id="service_3" />
 <clinic id="clinic_1">
 <doctor id="doctor_29">
 <speciality>Врач Узи</speciality>
@@ -1138,10 +1139,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_17"/>
+<service id="service_17" />
 <clinic id="clinic_1">
 <doctor id="doctor_30">
 <speciality>Педиатр</speciality>
@@ -1155,10 +1156,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3000</base_price>
+<base_price>6000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_18"/>
+<service id="service_18" />
 <clinic id="clinic_1">
 <doctor id="doctor_31">
 <speciality>Психиатр</speciality>
@@ -1172,10 +1173,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>4100</base_price>
+<base_price>5000</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_19"/>
+<service id="service_19" />
 <clinic id="clinic_1">
 <doctor id="doctor_32">
 <speciality>Ревматолог</speciality>
@@ -1189,10 +1190,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>5000</base_price>
+<base_price>4500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_20"/>
+<service id="service_20" />
 <clinic id="clinic_1">
 <doctor id="doctor_33">
 <speciality>Флеболог</speciality>
@@ -1206,10 +1207,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>2000</base_price>
+<base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_21"/>
+<service id="service_21" />
 <clinic id="clinic_1">
 <doctor id="doctor_34">
 <speciality>Дерматолог</speciality>
@@ -1223,10 +1224,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>2300</base_price>
+<base_price>2800</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_6"/>
+<service id="service_6" />
 <clinic id="clinic_1">
 <doctor id="doctor_35">
 <speciality>Терапевт</speciality>
@@ -1240,10 +1241,10 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>1200</base_price>
+<base_price>5500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_6"/>
+<service id="service_6" />
 <clinic id="clinic_1">
 <doctor id="doctor_37">
 <speciality>Терапевт</speciality>
@@ -1260,7 +1261,7 @@
 <base_price>2500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_16"/>
+<service id="service_16" />
 <clinic id="clinic_1">
 <doctor id="doctor_29">
 <speciality>Отоларинголог</speciality>
@@ -1277,7 +1278,7 @@
 <base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_24"/>
+<service id="service_24" />
 <clinic id="clinic_1">
 <doctor id="doctor_39">
 <speciality>Отоларинголог</speciality>
@@ -1294,7 +1295,7 @@
 <base_price>3500</base_price>
 <currency>RUR</currency>
 </price>
-<service id="service_24"/>
+<service id="service_24" />
 <clinic id="clinic_1">
 <doctor id="doctor_40">
 <speciality>Эндокринолог</speciality>
