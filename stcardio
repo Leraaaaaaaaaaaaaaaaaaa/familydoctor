@@ -412,7 +412,7 @@
 </doctor>
 <doctor id="doctor_36">
 <name>Михайловская Елена Николаевна</name>
-<url>https://stcardio.ru/doctors/mikhaylovskaya-elena-nikolayevna</url>
+<url>https://stcardio.ru/doctors/mikhaylovskaya-elena-nikolayevna/?utm_source=yandexserp</url>
 <description>Кардиолог-аритмолог</description>
 <picture>https://rawcdn.githack.com/fid-zum/main/refs/heads/main/foto/IMG_20260902_151815.jpg.webp</picture>
 <first_name>Елена</first_name>
@@ -478,7 +478,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3800</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -495,7 +495,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>6000</base_price>
+<base_price>8000</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -512,7 +512,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3800</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -529,7 +529,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>4500</base_price>
+<base_price>5000</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -546,7 +546,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>5000</base_price>
+<base_price>5500</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -563,7 +563,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>4500</base_price>
+<base_price>5000</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -597,7 +597,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3800</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -648,7 +648,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3800</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -665,7 +665,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>4500</base_price>
+<base_price>5000</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -699,7 +699,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3800</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -716,7 +716,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>4500</base_price>
+<base_price>5000</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -733,7 +733,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3800</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -750,7 +750,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>5000</base_price>
+<base_price>5500</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -767,7 +767,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>6000</base_price>
+<base_price>6500</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
@@ -801,7 +801,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3500</base_price>
+<base_price>4000</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_3"/>
@@ -818,7 +818,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3500</base_price>
+<base_price>3800</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_4"/>
@@ -988,7 +988,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3800</base_price>
+<base_price>5000</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_6"/>
@@ -1056,7 +1056,7 @@
 <appointment>true</appointment>
 <online_schedule>false</online_schedule>
 <price>
-<base_price>3800</base_price>
+<base_price>4300</base_price>
 <currency>RUR</currency>
 </price>
 <service id="service_1"/>
